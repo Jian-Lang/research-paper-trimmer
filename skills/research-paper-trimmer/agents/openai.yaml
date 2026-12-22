@@ -1,0 +1,4 @@
+interface:
+  display_name: "Research Paper Trimmer"
+  short_description: "Trim short final lines in LaTeX papers and verify the PDF"
+  default_prompt: "Use $research-paper-trimmer to preview deletion-only edits for short final lines in my local Overleaf project and verify the compiled PDF."
